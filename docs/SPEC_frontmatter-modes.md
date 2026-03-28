@@ -10,7 +10,7 @@ Reference: ../templates/TEMPLATE_frontmatter.md
 
 # SPEC: Mode Frontmatter
 
-> Zweck: Diese Spec definiert ein sinnvolles Frontmatter-Profil für versionierte Mode-Dateien in einem repo-basierten KiloCode-Versioning-System.
+> Zweck: Diese Spec definiert ein sinnvolles Frontmatter-Profil für versionierte Mode-Dateien im repo-basierten KiloCode Core System.
 
 ## 1. Ziel
 

@@ -10,7 +10,7 @@ Reference: BLUEPRINT_kilocode-versioning-system.md
 
 # Getting Started
 
-> Zweck: Diese Datei zeigt Dritten den einfachsten Einstieg in ein repo-basiertes KiloCode-Versioning-System.
+> Zweck: Diese Datei zeigt Dritten den einfachsten Einstieg in das repo-basierte KiloCode Core System.
 
 ## 1. Für wen ist das?
 

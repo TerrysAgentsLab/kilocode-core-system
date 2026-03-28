@@ -10,7 +10,7 @@ Reference: SPEC_portable-symlink-manager.md
 
 # SPEC: Symlink Inventory
 
-> Zweck: Diese Spec definiert das minimale Inventarformat, das ein portabler `symlink-manager` für ein repo-basiertes KiloCode-Versioning-System lesen und prüfen können soll.
+> Zweck: Diese Spec definiert das minimale Inventarformat, das ein portabler `symlink-manager` für ein repo-basiertes KiloCode Core System lesen und prüfen können soll.
 
 ## 1. Ziel
 
@@ -227,7 +227,7 @@ Das kann später ergänzt werden, gehört aber nicht zum Minimalstandard.
 
 ## 11. Empfehlung für das Versioning-System
 
-Für das `kilocode-versioning-system` würde ich diesen Standard setzen:
+Für das `kilocode-core-system` würde ich diesen Standard setzen:
 
 - Default-Datei: `SYMLINKS.md`
 - Standard-Speicherort: Repo-Root

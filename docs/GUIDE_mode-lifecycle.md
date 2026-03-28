@@ -10,7 +10,7 @@ Reference: BLUEPRINT_kilocode-versioning-system.md
 
 # Guide: Mode Lifecycle
 
-> Zweck: Diese Datei erklärt, wie sich ein Custom Mode durch das KiloCode-Versioning-System bewegt – von der ersten Idee bis zur aktiven oder archivierten Version.
+> Zweck: Diese Datei erklärt, wie sich ein Custom Mode durch die versionierbare Schicht des KiloCode Core Systems bewegt – von der ersten Idee bis zur aktiven oder archivierten Version.
 
 ## 1. Warum ein Lifecycle?
 

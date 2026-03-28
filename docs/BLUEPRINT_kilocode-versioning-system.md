@@ -5,16 +5,16 @@ Subdomain: KiloCode
 Date: 2026-03-28
 Version: v1.0
 Status: DRAFT
-Reference: ../_communication/ISSUE_kilocode_builtin-modes-versioning-gap.md
+Reference: README_repo-structure.md, ISSUE_known-gaps.md
 ---
 
-# Blaupause: KiloCode Versioning System
+# Blaupause: KiloCode Core System
 
 > Zweck: Diese Datei beschreibt die Struktur und das Grundprinzip eines repo-tauglichen Systems, mit dem KiloCode-Konfigurationen, Custom Modes und angrenzende Artefakte versionierbar, reviewbar und für Dritte nutzbar gemacht werden können.
 
 ## 1. Was ist das?
 
-Ein `KiloCode Versioning System` ist eine **Config-as-Code-Struktur** für KiloCode.
+Ein `KiloCode Core System` ist eine **Config-as-Code-Struktur** für KiloCode.
 
 Die Grundidee:
 
@@ -38,7 +38,7 @@ Ohne so ein System entstehen typischerweise diese Probleme:
 - Tests, Reviews und Freigaben passieren ohne stabile Quellenbasis
 - es gibt keine klare Trennung zwischen Entwurf, Entwicklung, aktivem Bestand und Archiv
 
-Das Versioning System löst genau diese Lücken.
+Das Core System adressiert genau diese Lücken.
 
 ## 3. Kernprinzipien
 
@@ -374,7 +374,7 @@ Ein zentrales Problem bleibt:
 
 Das heißt:
 
-- Ein repo-basiertes Versioning System kann **Custom Modes sehr gut** verwalten.
+- Ein repo-basiertes Core System kann **Custom Modes sehr gut** verwalten.
 - Es kann aber nicht alle harten Built-in-Grenzen von KiloCode alleine auflösen.
 
 Deshalb sollte ein drittverwendbares Repo diesen Punkt offen dokumentieren, statt falsche Vollständigkeit zu versprechen.
@@ -397,4 +397,4 @@ Dann hätten wir:
 
 ## 13. Kurzfassung für Dritte
 
-> Das `KiloCode Versioning System` ist eine repo-basierte Struktur, mit der Custom Modes, Konfigurationen und angrenzende KiloCode-Artefakte sauber versioniert, getestet, exportiert und betrieben werden können. Die fachliche Wahrheit liegt in lesbaren Quellen im Repo; Runtime-Dateien wie `custom_modes.yaml` sind davon getrennte Zielartefakte. So werden Änderungen nachvollziehbar, teamfähig und wiederverwendbar.
+> Das `KiloCode Core System` ist eine repo-basierte Struktur, mit der Custom Modes, Konfigurationen und angrenzende KiloCode-Artefakte sauber versioniert, getestet, exportiert und betrieben werden können. Die fachliche Wahrheit liegt in lesbaren Quellen im Repo; Runtime-Dateien wie `custom_modes.yaml` sind davon getrennte Zielartefakte. So werden Änderungen nachvollziehbar, teamfähig und wiederverwendbar.

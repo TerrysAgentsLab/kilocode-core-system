@@ -10,7 +10,7 @@ Reference: BLUEPRINT_kilocode-versioning-system.md
 
 # Repo Structure
 
-> Zweck: Diese Datei erklärt Dritten die empfohlene Ordner- und Artefaktstruktur eines repo-basierten KiloCode-Versioning-Systems.
+> Zweck: Diese Datei erklärt Dritten die empfohlene Ordner- und Artefaktstruktur des repo-basierten KiloCode Core Systems.
 
 ## 1. Grundidee
 
@@ -294,7 +294,7 @@ Diese Trennungen sind wichtig:
 - **keine** Betriebs-Tools direkt in `docs/`
 - **keine** Templates zwischen aktive Modes mischen
 - **keine** Knowledge-Dateien als operative Runtime-Dateien missbrauchen
-- **keine** beliebigen Komfort-Tools automatisch als Teil des Versionierungssystems ausgeben
+- **keine** beliebigen Komfort-Tools automatisch als Teil des Core Systems ausgeben
 
 Wenn diese Grenzen unscharf werden, verliert das System schnell seine Lesbarkeit.
 

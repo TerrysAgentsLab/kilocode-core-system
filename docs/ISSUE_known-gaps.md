@@ -5,12 +5,12 @@ Subdomain: KiloCode
 Date: 2026-03-28
 Version: v1.0
 Status: DRAFT
-Reference: ../_communication/ISSUE_kilocode_builtin-modes-versioning-gap.md
+Reference: BLUEPRINT_kilocode-versioning-system.md
 ---
 
 # Known Gaps
 
-> Zweck: Diese Datei dokumentiert offen die Grenzen des KiloCode-Versioning-Systems und die Stellen, an denen KiloCode selbst aktuell keine saubere, vollständig versionierbare Lösung anbietet.
+> Zweck: Diese Datei dokumentiert offen die Grenzen des KiloCode Core Systems und die Stellen, an denen KiloCode selbst aktuell keine saubere, vollständig versionierbare Lösung anbietet.
 
 ## 1. Warum diese Datei wichtig ist
 
@@ -28,7 +28,7 @@ sondern:
 
 ## 2. Wichtigste Grundgrenze
 
-Das KiloCode-Versioning-System kann:
+Das KiloCode Core System kann:
 
 - **Custom Modes**
 - **repo-basierte Quellen**
@@ -59,7 +59,7 @@ Das bedeutet:
 
 Folge:
 
-- Ein Versioning-System kann die **Custom-Mode-Schicht** sauber beherrschen
+- Ein Core System kann die **Custom-Mode-Schicht** sauber beherrschen
 - die **Built-in-Schicht** aber nur eingeschränkt
 
 ## 4. Gap: Built-in-Orchestrator-Routing
@@ -108,7 +108,7 @@ Warum?
 
 ## 7. Gap: Repo-System löst keine Produkt-UX-Probleme
 
-Ein repo-basiertes Versioning-System kann Ordnung, Nachvollziehbarkeit und Reviewbarkeit bringen.
+Ein repo-basiertes Core System kann Ordnung, Nachvollziehbarkeit und Reviewbarkeit bringen.
 
 Es löst aber nicht automatisch:
 
@@ -195,4 +195,4 @@ Eine gute Außenformulierung wäre:
 
 ## 13. Kurzfassung
 
-> Das KiloCode-Versioning-System löst die repo-basierte Verwaltung von Custom Modes sehr gut, aber nicht jede Grenze von KiloCode selbst. Besonders Built-in Modes, Built-in-Orchestrator-Routing und internes Laufzeitverhalten bleiben nur eingeschränkt kontrollierbar.
+> Das KiloCode Core System löst die repo-basierte Verwaltung von Custom Modes sehr gut, aber nicht jede Grenze von KiloCode selbst. Besonders Built-in Modes, Built-in-Orchestrator-Routing und internes Laufzeitverhalten bleiben nur eingeschränkt kontrollierbar.

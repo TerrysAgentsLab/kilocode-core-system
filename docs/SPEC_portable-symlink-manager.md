@@ -10,7 +10,7 @@ Reference: README_repo-structure.md
 
 # SPEC: Portable Symlink Manager
 
-> Zweck: Diese Spec beschreibt, wie der bestehende `symlink-manager` aus `IDE/tools/symlink-manager` in eine portable, drittverwendbare Version für das `kilocode-versioning-system` überführt werden kann.
+> Zweck: Diese Spec beschreibt, wie der bestehende `symlink-manager` aus `IDE/tools/symlink-manager` in eine portable, drittverwendbare Version für das `kilocode-core-system` überführt werden kann.
 
 ## 1. Ausgangspunkt
 
@@ -170,7 +170,7 @@ Das sind sinnvolle Ausbaustufen, aber keine Pflicht für einen ersten extern nut
 
 ## 6. Empfohlener Zielzustand im Paket
 
-Für das `kilocode-versioning-system` würde ich mittelfristig diese Form anstreben:
+Für das `kilocode-core-system` würde ich mittelfristig diese Form anstreben:
 
 ```text
 tools/

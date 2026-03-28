@@ -10,7 +10,7 @@ Reference: ../templates/TEMPLATE_frontmatter.md
 
 # SPEC: Rule Frontmatter
 
-> Zweck: Diese Spec definiert ein sinnvolles Frontmatter-Profil für Rules, Specs und Guides in einem repo-basierten KiloCode-Versioning-System.
+> Zweck: Diese Spec definiert ein sinnvolles Frontmatter-Profil für Rules, Specs und Guides im repo-basierten KiloCode Core System.
 
 ## 1. Ziel
 
@@ -281,9 +281,9 @@ Reference: SPEC_frontmatter-basics.md
 ---
 ```
 
-## 11. Empfehlung für das Versioning-System
+## 11. Empfehlung für das Core System
 
-Für das `kilocode-versioning-system` selbst würde ich deshalb so vorgehen:
+Für das `kilocode-core-system` selbst würde ich deshalb so vorgehen:
 
 - nach außen das **portable Kernprofil** als Standard dokumentieren
 - unsere **internen Scope-Felder** als optionale Zusatzschicht erklären
