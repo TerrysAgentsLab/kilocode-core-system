@@ -59,7 +59,19 @@ Der Schwerpunkt liegt auf:
 - ein übertragbares Beispiel-Repo zeigen
 - bekannte KiloCode-Grenzen offen dokumentieren
 
-## 4. Einstieg
+## 4. Was ist bereits enthalten?
+
+Der aktuelle Stand des Repos enthält bereits:
+
+- Dachdokumente zu Struktur, Einstieg, Lifecycle und bekannten Grenzen
+- Frontmatter- und Artefakt-Templates
+- ein `example-repo` als sichtbares Starter-Skelett
+- eine definierte Inventar-Logik rund um `SYMLINKS.md`
+- Spezifikationen für einen später portablen `symlink-manager`
+
+Der aktuelle Fokus liegt also nicht auf einem fertigen Tool-Bundle, sondern auf einer belastbaren, extrahierbaren Kernstruktur.
+
+## 5. Einstieg
 
 Wenn du neu in diesen Bereich kommst, lies am besten in dieser Reihenfolge:
 
@@ -79,15 +91,9 @@ Damit bekommst du nacheinander:
 
 ## Sprachstatus
 
-Der aktuelle Stand dieses Repos ist bewusst **German-first draft**.
+Aktuell ist das Repo bewusst **German-first draft**. Eine spätere zweisprachige Struktur (`de` / `en`) ist vorgesehen, aber die aktuelle Priorität liegt zuerst auf fachlicher Konsistenz und sauberem Repo-Schnitt.
 
-Das bedeutet:
-
-- die erste inhaltliche Schärfung passiert derzeit auf Deutsch
-- eine spätere zweisprachige Struktur (`de` / `en`) ist vorgesehen
-- die aktuelle Priorität liegt zuerst auf fachlicher Konsistenz und Repo-Schnitt
-
-## 5. Was dieses System leisten soll
+## 6. Was dieses System leisten soll
 
 Das Repo soll Dritten ermöglichen:
 
@@ -97,7 +103,7 @@ Das Repo soll Dritten ermöglichen:
 - Änderungen in Git zu reviewen
 - Qualität über Tests und Reviews sichtbar zu machen
 
-## 6. Was dieses System ausdrücklich nicht verspricht
+## 7. Was dieses System ausdrücklich nicht verspricht
 
 Auch dieses Repo ersetzt nicht automatisch Produktgrenzen von KiloCode.
 
@@ -109,7 +115,7 @@ Es löst also nicht vollständig:
 
 Es macht aber die **repo-basierte Custom-Mode-Schicht** deutlich sauberer und belastbarer.
 
-## 7. Nächster Ausbau
+## 8. Nächster Ausbau
 
 Wenn aus dieser Blaupause später ein wirklich extern nutzbares Repo-Paket werden soll, sind die nächsten sinnvollen Bausteine:
 
@@ -119,6 +125,6 @@ Wenn aus dieser Blaupause später ein wirklich extern nutzbares Repo-Paket werde
 - klare Extraktionsregeln für ein späteres eigenes Repo
 - optional Bootstrap- oder Install-Helfer
 
-## 8. Kurzfassung
+## 9. Kurzfassung
 
 > Dieses Repo beschreibt, wie man KiloCode-Custom-Modes, Runtime-Dateien und die dazugehörige Betriebsstruktur nicht nur lokal verwaltet, sondern als versionierbares, testbares und für Dritte verständliches System aufbaut.
