@@ -12,6 +12,8 @@ Reference: docs/BLUEPRINT_kilocode-versioning-system.md
 
 > Zweck: Dieses Repo sammelt die erste extrahierte Kernschicht für ein repo-basiertes KiloCode-System. Der aktuelle Schwerpunkt liegt auf Versionierung, Runtime-Struktur, Inventar-Logik, Templates und einem übertragbaren Starter-Skelett.
 
+> Status: Draft blueprint for repo-based KiloCode custom mode governance, runtime artifact management and supporting repo infrastructure.
+
 ## 1. Was ist das?
 
 Das `KiloCode Core System` ist kein einzelnes Script und kein einzelnes Tool.
@@ -71,7 +73,48 @@ Der aktuelle Stand des Repos enthält bereits:
 
 Der aktuelle Fokus liegt also nicht auf einem fertigen Tool-Bundle, sondern auf einer belastbaren, extrahierbaren Kernstruktur.
 
-## 5. Einstieg
+## 5. Was bekomme ich in 5 Minuten?
+
+Wenn du das Repo nur kurz verstehen willst, bekommst du in wenigen Minuten bereits:
+
+- ein Beispiel für die Trennung zwischen Quelle, Runtime und Live-Pfad
+- ein sichtbares Lifecycle-Schema für Custom Modes
+- Frontmatter-Templates für Modes und Rules
+- ein `example-repo` als Starter-Skelett
+- eine dokumentierte Inventar-Logik über `SYMLINKS.md`
+
+Der schnellste Pfad ist:
+
+1. `./example-repo/custom-modes/03_active/example-analyst.md`
+2. `./example-repo/runtime/custom_modes.yaml`
+3. `./example-repo/SYMLINKS.md`
+4. `./docs/README_repo-structure.md`
+
+## 6. Mini-Beispiel Ende-zu-Ende
+
+Ein minimales Beispiel im Repo sieht so aus:
+
+- Quelle:
+  - `example-repo/custom-modes/03_active/example-analyst.md`
+- Runtime-Artefakt:
+  - `example-repo/runtime/custom_modes.yaml`
+- Inventar:
+  - `example-repo/SYMLINKS.md`
+
+Die gedachte Logik dahinter ist:
+
+1. Ein Mode wird als lesbare Markdown-Quelle gepflegt.
+2. Nur freigegebene Modes aus `03_active` gehören in das Runtime-Artefakt.
+3. `SYMLINKS.md` beschreibt, an welchen Live-Pfaden Quelle oder Runtime später technisch erwartet werden.
+4. Ein `symlink-manager` oder ähnliches Tool setzt diese Inventar-Logik technisch um.
+
+Damit wird sichtbar:
+
+- was die fachliche Wahrheit ist
+- was das operative Zielartefakt ist
+- was nur die technische Live-Verknüpfung ist
+
+## 7. Einstieg
 
 Wenn du neu in diesen Bereich kommst, lies am besten in dieser Reihenfolge:
 
@@ -93,7 +136,7 @@ Damit bekommst du nacheinander:
 
 Aktuell ist das Repo bewusst **German-first draft**. Eine spätere zweisprachige Struktur (`de` / `en`) ist vorgesehen, aber die aktuelle Priorität liegt zuerst auf fachlicher Konsistenz und sauberem Repo-Schnitt.
 
-## 6. Was dieses System leisten soll
+## 8. Was dieses System leisten soll
 
 Das Repo soll Dritten ermöglichen:
 
@@ -103,7 +146,7 @@ Das Repo soll Dritten ermöglichen:
 - Änderungen in Git zu reviewen
 - Qualität über Tests und Reviews sichtbar zu machen
 
-## 7. Was dieses System ausdrücklich nicht verspricht
+## 9. Was dieses System ausdrücklich nicht verspricht
 
 Auch dieses Repo ersetzt nicht automatisch Produktgrenzen von KiloCode.
 
@@ -115,7 +158,7 @@ Es löst also nicht vollständig:
 
 Es macht aber die **repo-basierte Custom-Mode-Schicht** deutlich sauberer und belastbarer.
 
-## 8. Nächster Ausbau
+## 10. Nächster Ausbau
 
 Wenn aus dieser Blaupause später ein wirklich extern nutzbares Repo-Paket werden soll, sind die nächsten sinnvollen Bausteine:
 
@@ -125,6 +168,6 @@ Wenn aus dieser Blaupause später ein wirklich extern nutzbares Repo-Paket werde
 - klare Extraktionsregeln für ein späteres eigenes Repo
 - optional Bootstrap- oder Install-Helfer
 
-## 9. Kurzfassung
+## 11. Kurzfassung
 
 > Dieses Repo beschreibt, wie man KiloCode-Custom-Modes, Runtime-Dateien und die dazugehörige Betriebsstruktur nicht nur lokal verwaltet, sondern als versionierbares, testbares und für Dritte verständliches System aufbaut.
